@@ -1,4 +1,4 @@
-I turned my Unity trap demo into a chalk hopscotch course and added two traps beside the red 25-damage Hit pad: the yellow Pop pad deals 15 damage once and turns gray, and the purple Back pad sends the player to Start with their remaining health.
+Turned the Unity trap demo into a hopscotch course and added two traps beside the red 25 damage hit pad, the yellow Pop pad deals 15 damage once and turns gray, and the purple Back pad sends the player to start with their remaining health.
 
 [Trap Hop scene](<Demo/Trap Hop.png>) · [Five passing tests](<Demo/Trap Hop Tests.png>) · [Original demo video](<Demo/Trap Demo - Screenshot Collage.mp4>)
 

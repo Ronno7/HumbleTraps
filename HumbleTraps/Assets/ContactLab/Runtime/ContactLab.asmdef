@@ -1,0 +1,5 @@
+{
+    "name": "ContactLab",
+    "rootNamespace": "ContactLab",
+    "references": ["Unity.InputSystem", "Unity.ugui"]
+}

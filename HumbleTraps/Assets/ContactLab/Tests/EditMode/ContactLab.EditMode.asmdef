@@ -1,0 +1,6 @@
+{
+    "name": "ContactLab.EditMode",
+    "references": ["ContactLab", "TNRD.NSubstitute"],
+    "includePlatforms": ["Editor"],
+    "optionalUnityReferences": ["TestAssemblies"]
+}
